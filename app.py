@@ -193,7 +193,7 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 # PREMIUM HOMEPAGE HERO
-
+st.markdown('<div id="home"></div>', unsafe_allow_html=True)
 
 st.markdown("""
 <div class="premium-hero">
