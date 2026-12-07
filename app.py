@@ -366,7 +366,7 @@ if st.button("Submit Booking Enquiry"):
         st.warning("Please enter your name and phone number.")
 
 st.divider()
-
+st.markdown('<div id="contact"></div>', unsafe_allow_html=True)
 st.markdown("### 💗 Ella's Divine Beauty & Bridal Studio")
 st.write("📍 Vaithiswarankovil")
 st.write("📞 WhatsApp: +91 8428909415")
