@@ -90,6 +90,65 @@ hr {
     color: #80646a;
 }
 
+/* PREMIUM HERO SECTION */
+
+.premium-hero {
+    background: linear-gradient(135deg, #4f1025, #811f3d, #3b1021);
+    color: #fff8ed;
+    padding: 65px 30px;
+    border: 2px solid #c5a15b;
+    border-radius: 18px;
+    text-align: center;
+    margin: 20px 0;
+    box-shadow: 0 8px 25px rgba(60, 15, 30, 0.18);
+}
+
+.premium-hero .hero-eyebrow {
+    color: #e3c98e;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.premium-hero .hero-title {
+    color: #f5dfad !important;
+    font-size: 55px !important;
+    margin: 20px 0 5px;
+}
+
+.premium-hero .hero-subtitle {
+    color: #fff8ed;
+    letter-spacing: 3px;
+    font-size: 16px;
+}
+
+.premium-hero .hero-line {
+    width: 100px;
+    height: 2px;
+    background: #d8b76e;
+    margin: 25px auto;
+}
+
+.premium-hero .hero-tagline {
+    color: #f5dfad !important;
+    border: none;
+    font-size: 25px;
+}
+
+.premium-hero .hero-description {
+    color: #fff8ed;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.premium-hero .hero-location {
+    color: #e3c98e;
+    letter-spacing: 3px;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+
 </style>
 """, unsafe_allow_html=True)
 
