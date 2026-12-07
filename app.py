@@ -6,7 +6,42 @@ st.set_page_config(
     page_icon="💄",
     layout="wide"
 )
+st.markdown("""
+<style>
+.top-menu {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+    padding: 15px 5px;
+    background: #24151f;
+    border-radius: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+.top-menu a {
+    color: #f5dfc2 !important;
+    text-decoration: none !important;
+    font-weight: bold;
+    font-size: 14px;
+    white-space: nowrap;
+}
+.top-menu a:hover {
+    color: white !important;
+}
+</style>
 
+<div class="top-menu">
+    <a href="#home">HOME</a>
+    <a href="#our-bridal-gallery">GALLERY</a>
+    <a href="#bridal-packages">PACKAGES</a>
+    <a href="#muhurtham">MUHURTHAM</a>
+    <a href="#guest-services">SERVICES</a>
+    <a href="#academy">ACADEMY</a>
+    <a href="#contact">CONTACT</a>
+</div>
+""", unsafe_allow_html=True)
 client = genai.Client(
     api_key=st.secrets["GEMINI_API_KEY"]
 )
