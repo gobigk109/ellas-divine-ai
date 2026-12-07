@@ -156,34 +156,22 @@ hr {
 
 # PREMIUM HOMEPAGE HERO
 
+
 st.markdown("""
 <div class="premium-hero">
-    <div class="hero-eyebrow">BEAUTY • BRIDAL • ACADEMY</div>
-
-    <h1 class="hero-title">
-        ELLA'S DIVINE
-    </h1>
-
-    <div class="hero-subtitle">
-        BEAUTY & BRIDAL STUDIO | ACADEMY
-    </div>
-
-    <div class="hero-line"></div>
-
-    <h2 class="hero-tagline">
-        Your Beauty. Our Art. Your Special Moment.
-    </h2>
-
-    <p class="hero-description">
-        Experience elegant bridal makeup, professional beauty
-        services and practical beauty training at Ella's Divine.
-    </p>
-
-    <div class="hero-location">
-        VAITHISWARANKOVIL • TAMIL NADU
-    </div>
+<div class="hero-eyebrow">BEAUTY • BRIDAL • ACADEMY</div>
+<h1 class="hero-title">ELLA'S DIVINE</h1>
+<div class="hero-subtitle">BEAUTY & BRIDAL STUDIO | ACADEMY</div>
+<div class="hero-line"></div>
+<h2 class="hero-tagline">Your Beauty. Our Art. Your Special Moment.</h2>
+<p class="hero-description">
+Experience elegant bridal makeup, professional beauty
+services and practical beauty training at Ella's Divine.
+</p>
+<div class="hero-location">VAITHISWARANKOVIL • TAMIL NADU</div>
 </div>
 """, unsafe_allow_html=True)
+
 
 hero_col1, hero_col2 = st.columns(2)
 
