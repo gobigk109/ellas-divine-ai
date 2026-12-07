@@ -190,6 +190,28 @@ with hero_col2:
     )
 
 st.divider()
+# BRIDAL GALLERY
+from pathlib import Path
+
+st.divider()
+st.header("✨ Our Bridal Gallery")
+st.caption("Beautiful bridal looks by Ella's Divine")
+
+gallery_images = sorted(
+    Path(".").glob("WhatsApp Image 2026-12-07*.jpg")
+)
+
+gallery_images.append(Path("IMG_7812.jpg"))
+
+gallery_images = [p for p in gallery_images if p.exists()]
+
+gallery_cols = st.columns(3)
+
+for i, photo in enumerate(gallery_images):
+    with gallery_cols[i % 3]:
+        st.image(str(photo), use_container_width=True)
+
+st.divider()
 
 # BRIDAL PACKAGES
 st.header("💄 Signature Bridal Packages")
