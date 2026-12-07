@@ -11,29 +11,85 @@ client = genai.Client(
     api_key=st.secrets["GEMINI_API_KEY"]
 )
 
+
 st.markdown("""
 <style>
+/* PREMIUM ELLA'S DIVINE THEME */
+
 .stApp {
-    background: #fff7f3;
+    background: #fbf7f2;
+    color: #38252a;
 }
 
+.block-container {
+    max-width: 1200px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* HEADINGS */
 h1, h2, h3 {
-    color: #76152f;
+    color: #64172f !important;
+    font-family: Georgia, serif !important;
+    letter-spacing: 0.3px;
 }
 
+h1 {
+    font-size: 2.8rem !important;
+}
+
+h2 {
+    border-bottom: 2px solid #c5a15b;
+    padding-bottom: 10px;
+}
+
+/* NORMAL TEXT */
+p, label, .stMarkdown {
+    color: #49383b;
+}
+
+/* BUTTONS */
 .stButton button {
-    background-color: #76152f;
-    color: white;
-    border-radius: 12px;
+    background: #741b37;
+    color: #ffffff;
+    border: 1px solid #c5a15b;
+    border-radius: 25px;
+    padding: 10px 24px;
+    font-weight: 600;
 }
 
+.stButton button:hover {
+    background: #4f1025;
+    color: #ffffff;
+    border: 1px solid #d8b76e;
+}
+
+/* WHATSAPP LINKS */
 .stLinkButton a {
-    background-color: #25D366 !important;
+    background: #741b37 !important;
     color: white !important;
-    border: none !important;
-    border-radius: 12px !important;
+    border: 1px solid #c5a15b !important;
+    border-radius: 25px !important;
     font-weight: bold !important;
 }
+
+/* INPUT FIELDS */
+.stTextInput input,
+.stSelectbox div[data-baseweb="select"] {
+    border-radius: 10px;
+    border-color: #c5a15b;
+}
+
+/* DIVIDERS */
+hr {
+    border-color: #d8c39c;
+}
+
+/* CAPTIONS */
+.stCaption {
+    color: #80646a;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
