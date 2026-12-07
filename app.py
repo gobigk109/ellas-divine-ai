@@ -315,6 +315,7 @@ st.caption("Prices are per session.")
 st.divider()
 
 # GUEST SERVICES
+st.markdown('<div id="guest-services"></div>', unsafe_allow_html=True)
 st.header("🌸 Guest Packages")
 
 guest_services = {
