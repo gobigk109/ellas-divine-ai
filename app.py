@@ -198,7 +198,7 @@ st.header("✨ Our Bridal Gallery")
 st.caption("Beautiful bridal looks by Ella's Divine")
 
 gallery_images = sorted(
-    p for p in Path("ed").iterdir()
+    p for p in Path(".").iterdir()
     if p.is_file() and p.suffix.lower() in [".jpg", ".jpeg", ".png", ".webp"]
 )
 
