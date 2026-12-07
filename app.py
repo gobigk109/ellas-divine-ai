@@ -180,7 +180,18 @@ hr {
 """, unsafe_allow_html=True)
 
 # BRAND BANNER
-
+st.markdown("""
+<div class="top-nav">
+    <a href="#home">HOME</a>
+    <a href="#gallery">GALLERY</a>
+    <a href="#bridal-packages">BRIDAL PACKAGES</a>
+    <a href="#muhurtham">MUHURTHAM</a>
+    <a href="#guest-services">SERVICES</a>
+    <a href="#booking">BOOKING</a>
+    <a href="#ai-assistant">AI ASSISTANT</a>
+    <a href="#contact">CONTACT</a>
+</div>
+""", unsafe_allow_html=True)
 # PREMIUM HOMEPAGE HERO
 
 
