@@ -198,10 +198,10 @@ st.header("✨ Our Bridal Gallery")
 st.caption("Beautiful bridal looks by Ella's Divine")
 
 gallery_images = sorted(
-    Path(".").glob("WhatsApp Image 2026-12-07*.jpg")
+    Path("ed").glob("WhatsApp Image 2026-12-07*.jpg")
 )
 
-gallery_images.append(Path("IMG_7812.jpg"))
+gallery_images.append(Path("ed/IMG_7812.jpg"))
 
 gallery_images = [p for p in gallery_images if p.exists()]
 
