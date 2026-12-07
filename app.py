@@ -198,12 +198,9 @@ st.header("✨ Our Bridal Gallery")
 st.caption("Beautiful bridal looks by Ella's Divine")
 
 gallery_images = sorted(
-    Path("ed").glob("WhatsApp Image 2026-12-07*.jpg")
+    p for p in Path("ed").iterdir()
+    if p.is_file() and p.suffix.lower() in [".jpg", ".jpeg", ".png", ".webp"]
 )
-
-gallery_images.append(Path("ed/IMG_7812.jpg"))
-
-gallery_images = [p for p in gallery_images if p.exists()]
 
 gallery_cols = st.columns(3)
 
