@@ -148,7 +148,34 @@ hr {
     font-size: 13px;
 }
 
+/* TOP HORIZONTAL NAVIGATION */
+.top-nav {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background: #4f1025;
+    border: 1px solid #c5a15b;
+    border-radius: 10px;
+    padding: 14px 10px;
+    margin: 10px 0 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
 
+.top-nav a {
+    color: #f5dfad !important;
+    text-decoration: none !important;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.top-nav a:hover {
+    color: white !important;
+    text-decoration: underline !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
