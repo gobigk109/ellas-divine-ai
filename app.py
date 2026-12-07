@@ -229,6 +229,7 @@ with hero_col2:
 
 st.divider()
 # BRIDAL GALLERY
+st.markdown('<div id="gallery"></div>', unsafe_allow_html=True)
 from pathlib import Path
 
 st.divider()
