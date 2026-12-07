@@ -394,7 +394,7 @@ with st.form("ai_chat_form", clear_on_submit=True):
     user_question = st.text_input("Ask Ella's Divine...")
     send_question = st.form_submit_button("Send")
 
-if user_question:
+if send_question and user_question:
     st.session_state.chat_history.append(
         ("user", user_question)
     )
