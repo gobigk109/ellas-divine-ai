@@ -390,7 +390,9 @@ for role, message in st.session_state.chat_history:
     with st.chat_message(role):
         st.write(message)
 
-user_question = st.chat_input("Ask Ella's Divine...")
+with st.form("ai_chat_form", clear_on_submit=True):
+    user_question = st.text_input("Ask Ella's Divine...")
+    send_question = st.form_submit_button("Send")
 
 if user_question:
     st.session_state.chat_history.append(
