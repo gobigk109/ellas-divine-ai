@@ -182,7 +182,7 @@ hr {
 # BRAND BANNER
 st.markdown("""
 <div class="top-nav">
-    <a href="#home">HOME</a>
+    <a href="/">HOME</a>
     <a href="#gallery">GALLERY</a>
     <a href="#bridal-packages">BRIDAL PACKAGES</a>
     <a href="#muhurtham">MUHURTHAM</a>
