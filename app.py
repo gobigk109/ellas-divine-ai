@@ -250,6 +250,7 @@ for i, photo in enumerate(gallery_images):
 st.divider()
 
 # BRIDAL PACKAGES
+st.markdown('<div id="bridal-packages"></div>', unsafe_allow_html=True)
 st.header("💄 Signature Bridal Packages")
 
 st.image(
@@ -280,6 +281,7 @@ st.link_button(
 )
 
 # MUHURTHAM PACKAGES
+st.markdown('<div id="muhurtham"></div>', unsafe_allow_html=True)
 st.header("👑 Muhurtham / Reception / Engagement")
 
 st.image(
