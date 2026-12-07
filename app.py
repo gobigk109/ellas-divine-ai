@@ -379,7 +379,7 @@ st.write("📸 Instagram: @ellas_divine_bridal_studio")
 # ELLA'S DIVINE CHAT ASSISTANT
 
 st.divider()
-st.header("🤖 Ella's Divine AI Assistant")
+st.header("🤖 Ella's Divine AI Assistant", anchor="ai-assistant")
 st.write("Ask me about Bridal Makeup, Packages, Prices and Booking!")
 st.caption("தமிழ் அல்லது English-ல் கேள்வி கேட்கலாம்.")
 
