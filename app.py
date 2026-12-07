@@ -94,14 +94,53 @@ hr {
 """, unsafe_allow_html=True)
 
 # BRAND BANNER
-st.image(
-    "WhatsApp Image 2026-10-30 at 11.26.35 PM.jpeg",
-    use_container_width=True
-)
 
-st.title("Ella's Divine")
-st.subheader("Beauty & Bridal Studio & Academy")
-st.markdown("### Your Dream Look, Our Promise ❤️")
+# PREMIUM HOMEPAGE HERO
+
+st.markdown("""
+<div class="premium-hero">
+    <div class="hero-eyebrow">BEAUTY • BRIDAL • ACADEMY</div>
+
+    <h1 class="hero-title">
+        ELLA'S DIVINE
+    </h1>
+
+    <div class="hero-subtitle">
+        BEAUTY & BRIDAL STUDIO | ACADEMY
+    </div>
+
+    <div class="hero-line"></div>
+
+    <h2 class="hero-tagline">
+        Your Beauty. Our Art. Your Special Moment.
+    </h2>
+
+    <p class="hero-description">
+        Experience elegant bridal makeup, professional beauty
+        services and practical beauty training at Ella's Divine.
+    </p>
+
+    <div class="hero-location">
+        VAITHISWARANKOVIL • TAMIL NADU
+    </div>
+</div>
+""", unsafe_allow_html=True)
+
+hero_col1, hero_col2 = st.columns(2)
+
+with hero_col1:
+    st.link_button(
+        "💬 BOOK APPOINTMENT",
+        "https://wa.me/918428909415?text=Hello%20Ella%27s%20Divine,%20I%20want%20to%20book%20an%20appointment.",
+        use_container_width=True
+    )
+
+with hero_col2:
+    st.link_button(
+        "📍 VISIT OUR STUDIO",
+        "https://share.google/9JXUSVzi2tXfncoiO",
+        use_container_width=True
+    )
 
 st.divider()
 
