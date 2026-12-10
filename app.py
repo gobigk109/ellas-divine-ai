@@ -381,7 +381,7 @@ st.write("See what our customers say about Ella's Divine.")
 
 st.link_button(
     "⭐ Read Our Google Reviews",
-    "https://maps.app.goo.gl/VW9dy7Zo7GVJuQkr7",
+    "https://share.google/12RZ8zwUtzKq4JjDH",
     use_container_width=True
 )
 
