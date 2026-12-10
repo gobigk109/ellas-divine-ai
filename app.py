@@ -375,6 +375,15 @@ st.link_button(
     "https://share.google/9JXUSVzi2tXfncoiO"
 )
 st.write("📸 Instagram: @ellas_divine_bridal_studio")
+st.subheader("⭐ Customer Reviews")
+
+st.write("See what our customers say about Ella's Divine.")
+
+st.link_button(
+    "⭐ Read Our Google Reviews",
+    "https://maps.app.goo.gl/VW9dy7Zo7GVJuQkr7",
+    use_container_width=True
+)
 
 # ELLA'S DIVINE CHAT ASSISTANT
 
