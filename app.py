@@ -382,8 +382,7 @@ st.write("See what our customers say about Ella's Divine.")
 
 st.link_button(
     "⭐ Read Our Google Reviews",
-https://www.google.com/search?q=ella%27s+divine+bridal+studio+%26+academy+reviews&shem=epsd1,esd2e,rimspwouoe,sdpie&source=sh/x/page/hdr/m1/1&kgs=fa50d863b8804c5f&utm_source=epsd1,esd2e,rimspwouoe,sdpie,sh/x/page/hdr/m1/1#
-
+https://business.google.com/reviews
     use_container_width=True
 )
 
