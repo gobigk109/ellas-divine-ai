@@ -48,6 +48,16 @@ p, label, .stMarkdown {
     color: #49383b;
 }
 
+/* GOOGLE REVIEW BUTTON */
+div[data-testid="stLinkButton"] a {
+    background-color: #64172f !important;
+    color: #ffffff !important;
+    border: 2px solid #c5a15b !important;
+}
+
+div[data-testid="stLinkButton"] a span {
+    color: #ffffff !important;
+}
 /* BUTTONS */
 .stButton button {
     background: #741b37;
