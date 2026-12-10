@@ -381,7 +381,8 @@ st.write("See what our customers say about Ella's Divine.")
 
 st.link_button(
     "⭐ Read Our Google Reviews",
-    https://www.google.com/search?sca_esv=87b2053941078ac5&hl=en-GB&authuser=0&sxsrf=AKL5yDiQv_eckMdY11qRyt8umgLzLsJoZg:1796911795846&q=Ella%27s+Divine+Bridal+Studio+%26+Academy&si=AE1YtOqiKPb2pdLXAi8quZ9vbH4aVq_aX8-3H9iFBLpRNK95c0M-GUAwuIdcGeEma9Qy-iIOSU_fGI-n5XyAj5ofTSbuRrCSLE7HI35B8Dex1mJd9MoTlSY_63L-0RXS0A74hZzcHdGNrvaiVmEXRpJzc3j676cLtzcnzQLmpq_pZTQrH67LWZg%3D&uds=AE2AFgY_DohjxOfP1anbPCaNqOK-i0PoL6l5wYnWYJ9WNC0fJwGY1kCmE1eSk6eWV_JWqh-rADtVZe6z5dV9jiUMJC0j25kt8sTsFDElt_C4uGR6uDpJbiYeHQVLB7M8bsnZmThH6r0n89zzqjWFtJT3xPkkqJotKA&sa=X&ved=2ahUKEwjss6KKgsmYAxUWi-EIHWPtJS0QrrQLegQIExAA
+https://www.google.com/search?q=ella%27s+divine+bridal+studio+%26+academy+reviews&shem=epsd1,esd2e,rimspwouoe,sdpie&source=sh/x/page/hdr/m1/1&kgs=fa50d863b8804c5f&utm_source=epsd1,esd2e,rimspwouoe,sdpie,sh/x/page/hdr/m1/1#
+
     use_container_width=True
 )
 
