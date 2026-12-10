@@ -426,6 +426,65 @@ BUSINESS DETAILS:
 Location: Vaithiswarankovil, Tamil Nadu
 WhatsApp: +91 8428909415
 
+# CUSTOMER REVIEWS
+st.markdown('<div id="reviews"></div>', unsafe_allow_html=True)
+
+st.divider()
+st.header("⭐ Customer Love & Reviews")
+st.caption("Real experiences shared by our happy customers.")
+
+reviews = [
+    {
+        "name": "Lakshmipriya",
+        "review": "Thank you for making my day so special. Your hairdo was my favorite one, and the saree draping was beautiful."
+    },
+    {
+        "name": "Bala Bala",
+        "review": "The bridal makeup done for my sister was absolutely beautiful and elegant. We loved the final look. Highly recommended!"
+    },
+    {
+        "name": "Aarthi Aarthi",
+        "review": "Makeup is super, thanks sis!"
+    },
+    {
+        "name": "Ezhil G",
+        "review": "Absolutely loved the makeup. The look was elegant, flawless and beautifully done. Highly recommended!"
+    },
+    {
+        "name": "Deepika Prabhas",
+        "review": "Loved the hairdo and saree draping. Both were done beautifully and perfectly."
+    },
+    {
+        "name": "Reshma",
+        "review": "I had a wonderful experience. The result was more than expected. Thank you so much for the awesome work."
+    },
+    {
+        "name": "Gayathri Shankar",
+        "review": "Took saree drape, makeup and hairdo service. Very neat work, friendly approach and on time."
+    },
+    {
+        "name": "Anisha Inbaraj",
+        "review": "She listens carefully to my preferences and works with great patience. The makeup was long-lasting, natural and professional."
+    }
+]
+
+review_cols = st.columns(2)
+
+for i, item in enumerate(reviews):
+    with review_cols[i % 2]:
+        with st.container(border=True):
+            st.subheader(item["name"])
+            st.markdown("⭐ ⭐ ⭐ ⭐ ⭐")
+            st.write(item["review"])
+
+st.link_button(
+    "Read All Google Reviews",
+    "https://share.google/12RZ8zwUtzKq4JjDH",
+    use_container_width=True
+)
+
+st.divider()
+
 BRIDAL PACKAGES:
 Basic Bridal: ₹6,000
 HD Bridal: ₹8,000
