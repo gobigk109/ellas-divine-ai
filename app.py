@@ -48,48 +48,29 @@ p, label, .stMarkdown {
     color: #49383b;
 }
 
-/* GOOGLE REVIEW BUTTON */
+/* LINK BUTTON TEXT VISIBILITY */
 div[data-testid="stLinkButton"] a {
     background-color: #64172f !important;
     color: #ffffff !important;
     border: 2px solid #c5a15b !important;
+    border-radius: 25px !important;
+    font-weight: 700 !important;
+    opacity: 1 !important;
 }
 
+div[data-testid="stLinkButton"] a p,
 div[data-testid="stLinkButton"] a span {
     color: #ffffff !important;
+    background: transparent !important;
+    opacity: 1 !important;
 }
-/* BUTTONS */
+
+/* NORMAL BUTTON */
 .stButton button {
-    background: #741b37;
-    color: #ffffff;
-    border: 1px solid #c5a15b;
-    border-radius: 25px;
-    padding: 10px 24px;
-    font-weight: 600;
-}
-
-.stButton button:hover {
-    background: #4f1025;
-    color: #ffffff;
-    border: 1px solid #d8b76e;
-}
-
-/* WHATSAPP LINKS */
-.stLinkButton a {
-    background: #741b37 !important;
-    color: white !important;
+    background-color: #741b37 !important;
+    color: #ffffff !important;
     border: 1px solid #c5a15b !important;
-    border-radius: 25px !important;
-    font-weight: bold !important;
 }
-
-/* INPUT FIELDS */
-.stTextInput input,
-.stSelectbox div[data-baseweb="select"] {
-    border-radius: 10px;
-    border-color: #c5a15b;
-}
-
 /* DIVIDERS */
 hr {
     border-color: #d8c39c;
