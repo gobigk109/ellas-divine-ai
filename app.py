@@ -427,10 +427,10 @@ Location: Vaithiswarankovil, Tamil Nadu
 WhatsApp: +91 8428909415
 
 # CUSTOMER REVIEWS
-st.markdown('<div id="reviews"></div>', unsafe_allow_html=True)
+st.header("⭐ Customer Love & Reviews", anchor="reviews")
 
 st.divider()
-st.header("⭐ Customer Love & Reviews")
+
 st.caption("Real experiences shared by our happy customers.")
 
 reviews = [
